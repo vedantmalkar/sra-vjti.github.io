@@ -344,6 +344,12 @@ alumni:
       - Researcher at Institute for Experiential Robotics
     linkedin: 'https://www.linkedin.com/in/jitesh-sonkusare-11b118198/'
     github: 'https://github.com/jitesh3023'
+  - name: Akshat Bhanushali
+    year: 2022
+    current:
+      - Software Developer 2 @ Oracle (OFSS)
+    linkedin: 'https://www.linkedin.com/in/akshat-bhanushali-7bab5321b/'
+    github: 'https://github.com/AkshatBB'
   - name: Lukesh Ankamwar
     year: 2022
     current:
